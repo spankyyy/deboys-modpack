@@ -4104,11 +4104,6 @@ hash = "2710e371ffc1fa9092fa9540b7d7cece847fb716f498d60c9a6af1b7d4fc1bd0"
 metafile = true
 
 [[files]]
-file = "mods/immersive-portals-neoforge.pw.toml"
-hash = "ac0f4ecde3f081c4b951981b3d2ea8c08b49e61399b13a91e23d84c59306cac1"
-metafile = true
-
-[[files]]
 file = "mods/infinite-trading.pw.toml"
 hash = "3d016fdb3591294618185e06922020b344d758c94f0e5dec0bb65f0f2489e0ca"
 metafile = true
@@ -4121,11 +4116,6 @@ metafile = true
 [[files]]
 file = "mods/inventory-essentials.pw.toml"
 hash = "1c30f85712dbb8fcdc73c5a72c8405c7edfce8cba952cd5cb9730f4be1cbd9bb"
-metafile = true
-
-[[files]]
-file = "mods/ip-x-sable-x-voxy.pw.toml"
-hash = "7e5ba00aa3afadf20d444f5e40ec6d0707f5ecf6f72a9a7e37b105dca1822bc5"
 metafile = true
 
 [[files]]
