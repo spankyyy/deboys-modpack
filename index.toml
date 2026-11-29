@@ -3799,6 +3799,11 @@ hash = "9f4de534b4b358ec5c78329266cdf7f698f75fc58dfb62f4cb59edf1607c34fb"
 metafile = true
 
 [[files]]
+file = "mods/create-more-package-couriers.pw.toml"
+hash = "3cf5c899fd967be701272b413207fe27bb360304085d7b27656dac17109f526e"
+metafile = true
+
+[[files]]
 file = "mods/create-more-parallel-pipes.pw.toml"
 hash = "46f6cc50a2a2111380ed4d3ad6ec0242c6209c497df96c595dd9c5001c25914e"
 metafile = true
