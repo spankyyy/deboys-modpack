@@ -3589,6 +3589,11 @@ hash = "987ae7fd3befb45f0943ddacce622146a49fa4deb9f73e49a56c97dab48ed4bb"
 metafile = true
 
 [[files]]
+file = "mods/collapsible-groups.pw.toml"
+hash = "ebcaf6e97070471026b7010ed3081099239bf856539782cf7723c37971c28237"
+metafile = true
+
+[[files]]
 file = "mods/collective.pw.toml"
 hash = "6374ec24dadf92463192db00d186a06e0e40f4cfdc473d2b2b3ed7c20e62852b"
 metafile = true
