@@ -4527,8 +4527,8 @@ hash = "19fb1003c0b02d58623fb9f6fc17d3413afde786569b65e8521fc96ce46b8216"
 metafile = true
 
 [[files]]
-file = "mods/shadeless.pw.toml"
-hash = "1df67190bad0ab3eac7f188cd6075912c8e8c66d68b6b023b4875cf131c86c58"
+file = "mods/shadow-drop.pw.toml"
+hash = "7c6496cd4ccf7368f310313d2869526973fa56a51952f96788f6da382a2d90f1"
 metafile = true
 
 [[files]]
