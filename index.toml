@@ -3695,7 +3695,7 @@ metafile = true
 
 [[files]]
 file = "mods/create-aeronautics.pw.toml"
-hash = "6baee3ec3275720733175c84c9a9f9604ea87d6889e40c1683825a4e3b72652f"
+hash = "19005d189b90d95b5b981784480f1a39bf24022535f71b9afd7175e17216a038"
 metafile = true
 
 [[files]]
@@ -3755,7 +3755,7 @@ metafile = true
 
 [[files]]
 file = "mods/create-deep-seas.pw.toml"
-hash = "a6f45d1ab74854f499b0902c2338dbeb985a0f7a6aba11e906ef6d14413a3df0"
+hash = "c4f8f71ce17c44e0dfd0e68a037f4bc16b9136ee1f523de1fbed6f476bca3d85"
 metafile = true
 
 [[files]]
