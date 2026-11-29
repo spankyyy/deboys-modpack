@@ -3529,6 +3529,11 @@ hash = "62fad3ad3c6c9ef3f4ce09105411f2683d4d30c4e3ca2bb818b30e728b02ede3"
 metafile = true
 
 [[files]]
+file = "mods/bits-n-tracks-ce.pw.toml"
+hash = "7e0d875058e27536ffb0928f4c6b93fc569febf5f270290b625bc8cb64d95bfb"
+metafile = true
+
+[[files]]
 file = "mods/blocks-bogies.pw.toml"
 hash = "8b00c23906abd87ad5daeada929ccd6072b6a1a4a2f16473c19a517a9a891445"
 metafile = true
@@ -3870,7 +3875,7 @@ metafile = true
 
 [[files]]
 file = "mods/create.pw.toml"
-hash = "4b0ca63279620ec9ba4c63820a9d4f9ceea9b717227137ea19e5c420c820f858"
+hash = "dcaf5f2e28db0b9a127d0167456832341045ddc9aec058c3d9fcf53f618d2404"
 metafile = true
 
 [[files]]
