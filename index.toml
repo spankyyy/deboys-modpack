@@ -3814,6 +3814,11 @@ hash = "e8d127fc1b86ab114f8bc52b6696c013f5ba92b3a6118a17c303e76c2b65be55"
 metafile = true
 
 [[files]]
+file = "mods/create-pocket-sized.pw.toml"
+hash = "e21aa439072c802a71995b5548b966fba7a36ad2863bc14b3c14a05c8b31cd8b"
+metafile = true
+
+[[files]]
 file = "mods/create-power-chip.pw.toml"
 hash = "7560b89bc1720104cd0db73bb69c765f12711c4f95b134002c30f7f87cd39756"
 metafile = true
