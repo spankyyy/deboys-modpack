@@ -3419,11 +3419,6 @@ hash = "3b4ba48e201b9407dbf4bd8d42696391333c38d3abcd154dc2abbf9ca9e5969a"
 metafile = true
 
 [[files]]
-file = "mods/ambush.pw.toml"
-hash = "66767347f0170e3beff6d2d3d3d582e19feef30192dcd89861da858de4eeb3dc"
-metafile = true
-
-[[files]]
 file = "mods/apotheosis.pw.toml"
 hash = "c37d318ec5eb764d9aac8ce9059e77c8dbb9ef99626b71cd1b8109c0b50334b3"
 metafile = true
