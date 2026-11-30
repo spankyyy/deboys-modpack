@@ -1,0 +1,8 @@
+name = "Simulated Hoses"
+filename = "simulatedhoses-0.1.8-alpha.jar"
+side = "both"
+
+[download]
+url = "https://github.com/lakeOpossMC/Simulated-Hoses/releases/download/a0.1.8/simulatedhoses-0.1.8-alpha.jar"
+hash-format = "sha256"
+hash = "25fd4d1281abe79f5d539d4bac4bdef4c92feb59720f2531e2bdaf90999c405c"

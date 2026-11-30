@@ -4557,6 +4557,11 @@ hash = "b84b0bea803209c4bd2664e9cc8828ceb967282f383109d8d09d6e8b6f61da62"
 metafile = true
 
 [[files]]
+file = "mods/simulatedhoses.pw.toml"
+hash = "c301bdfc0f9c8fe50b7d322b44fcdc4ce064ad563e936b5414d99a2f505b5214"
+metafile = true
+
+[[files]]
 file = "mods/slice-and-dice.pw.toml"
 hash = "5f6093032237f78742e718d9fe97d80e962738a2969036deaec0229c7d037e3e"
 metafile = true
