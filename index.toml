@@ -3724,11 +3724,6 @@ hash = "0ee826bfd33e2ae015b091292b43df361ba0ce7ba6cb09afa465f9643959aee9"
 metafile = true
 
 [[files]]
-file = "mods/create-cobblestone-no-limit.pw.toml"
-hash = "af6ab63457fe3b336cf18243b3e534e707b0096f2a02213ac3bfd0543e21b85a"
-metafile = true
-
-[[files]]
 file = "mods/create-cobblestone.pw.toml"
 hash = "265c47a67d9e22610bcad5418fcdf0d08fc0f051822d8a744947c97fe451ea53"
 metafile = true
